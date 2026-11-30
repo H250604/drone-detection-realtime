@@ -17,7 +17,11 @@ Mô hình YOLOv8n (khởi tạo từ trọng số COCO) được huấn luyện 
 | FPS (GPU RTX 2050) | khoảng 21 |
 
 So sánh với mô hình v1 (imgsz 640): v1 mất dấu drone từ khoảng khung 278/319, v2 không mất dấu.
+## Hình ảnh
 
+![Đường cong huấn luyện](results.jpg)
+
+![Giao diện ứng dụng](AnhGiaoDienApp.jpg)
 ## Chạy nhanh
 
 ```bash
