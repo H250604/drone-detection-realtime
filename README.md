@@ -22,6 +22,9 @@ So sánh với mô hình v1 (imgsz 640): v1 mất dấu drone từ khoảng khun
 ![Đường cong huấn luyện](results.jpg)
 
 ![Giao diện ứng dụng](AnhGiaoDienApp.jpg)
+## Bản chạy sẵn (Windows)
+
+Tải ứng dụng đóng gói sẵn, không cần cài Python, tại mục [Releases](https://github.com/H250604/drone-detection-realtime/releases). Giải nén rồi chạy `realtime_app.exe` (dùng 7-Zip hoặc WinRAR để giải nén).
 ## Chạy nhanh
 
 ```bash
