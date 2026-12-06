@@ -1,7 +1,7 @@
 # Phát hiện drone thời gian thực bằng YOLOv8n
 
 Đồ án tốt nghiệp: **Nghiên cứu ứng dụng thị giác máy tính trong phát hiện drone thời gian thực**.
-Giảng viên hướng dẫn: TS. Hà Minh Cường, TS. Hoàng Tích Phúc.
+Giảng viên hướng dẫn: TS. Hà Minh Cường, ThS. Hoàng Tích Phúc.
 
 Mô hình YOLOv8n (khởi tạo từ trọng số COCO) được huấn luyện trên bộ dữ liệu Seraphim và đóng gói thành ứng dụng Tkinter phát hiện drone theo thời gian thực từ webcam, file video hoặc file ảnh.
 
